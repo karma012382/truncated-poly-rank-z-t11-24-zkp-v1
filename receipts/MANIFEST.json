@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "statement": "For each entry, the salted JSON file with SHA-256 equal to input_sha256 encodes a symmetric (U == V) integer bilinear algorithm with r terms for length-n truncated polynomial multiplication over Z, verified without overflow in RISC Zero zkVM 3.2.0.",
+  "zkvm_version": "3.2.0",
+  "rust_toolchain_tag": "r0.1.97.0",
+  "rust_toolchain_tarball_sha256": "100b597d605b706bec94e1d32bfaaf5851df8d75173f986d4b56a3e90916be53",
+  "image_id": "1ebf705229c1c6e197644ef4fb3d12a83162b4f58063499dad0838b3c74c6119",
+  "elf_file": "guest/guest.elf",
+  "elf_bytes": 188660,
+  "elf_sha256": "05b74b7007089aaa6bbb75c10ce8bf2a6b815a49a43a000885a4ed6930adbf39",
+  "journal_format": "u32_le(dimension) || u32_le(rank) || sha256(raw_json_bytes) [40 bytes]",
+  "receipt_kind": "Succinct",
+  "receipts": [
+    {
+      "name": "T11_r34",
+      "dimension": 11,
+      "rank": 34,
+      "symmetric": true,
+      "input_sha256": "cea37d3edb4cc4ecca7896e97096354ff1eb2a3bcf8784e993f06eaa7a209e9b",
+      "journal_hex": "0b00000022000000cea37d3edb4cc4ecca7896e97096354ff1eb2a3bcf8784e993f06eaa7a209e9b",
+      "receipt_file": "T11_r34.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "f285914bc37dd554c712e83aab91e95318067f29049db709c465157e2997dfea"
+    },
+    {
+      "name": "T12_r38",
+      "dimension": 12,
+      "rank": 38,
+      "symmetric": true,
+      "input_sha256": "245e02d70b091f4fa4aa1392ba606b1046d250e09e5ddadb26ef27181b62475a",
+      "journal_hex": "0c00000026000000245e02d70b091f4fa4aa1392ba606b1046d250e09e5ddadb26ef27181b62475a",
+      "receipt_file": "T12_r38.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "0827d00863d82776a375b56ab2ed68684b031c9c3d99248b55c3cf0ed5a64ebc"
+    },
+    {
+      "name": "T13_r42",
+      "dimension": 13,
+      "rank": 42,
+      "symmetric": true,
+      "input_sha256": "3b0c436405001ba21415adfabbd22992142eccd5ffad8d369d4400c30dbc6fd4",
+      "journal_hex": "0d0000002a0000003b0c436405001ba21415adfabbd22992142eccd5ffad8d369d4400c30dbc6fd4",
+      "receipt_file": "T13_r42.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "e558f4934a7193ff67cc28ae2426e43afcf3fcf6efd5d960d1c37d9ad961a621"
+    },
+    {
+      "name": "T14_r47",
+      "dimension": 14,
+      "rank": 47,
+      "symmetric": true,
+      "input_sha256": "59cb56653a707d5de399c627c58451633ef34db1455529a6b2530928491c8beb",
+      "journal_hex": "0e0000002f00000059cb56653a707d5de399c627c58451633ef34db1455529a6b2530928491c8beb",
+      "receipt_file": "T14_r47.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "0174805821f54d49249cd6862e030c0188599923dfa9a0f06be841f196301612"
+    },
+    {
+      "name": "T15_r51",
+      "dimension": 15,
+      "rank": 51,
+      "symmetric": true,
+      "input_sha256": "65691e4b89659323520891b74eae22c87a991c951fc2d29f6bda885893dc1173",
+      "journal_hex": "0f0000003300000065691e4b89659323520891b74eae22c87a991c951fc2d29f6bda885893dc1173",
+      "receipt_file": "T15_r51.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "e9a338429c620e26cc8e98fc127cca0b2c1e87127664cac61e90c63eb51f0d76"
+    },
+    {
+      "name": "T16_r56",
+      "dimension": 16,
+      "rank": 56,
+      "symmetric": true,
+      "input_sha256": "b286a16f459d60eff1eab2bd442f69448047714e061e6eb82313302a1b86a3a9",
+      "journal_hex": "1000000038000000b286a16f459d60eff1eab2bd442f69448047714e061e6eb82313302a1b86a3a9",
+      "receipt_file": "T16_r56.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "82164d9c7f8eff18301429040f180e4335f6cdad3656462c7ae6bc1a411490c9"
+    },
+    {
+      "name": "T17_r61",
+      "dimension": 17,
+      "rank": 61,
+      "symmetric": true,
+      "input_sha256": "eb7402080a882a12dc8b173025d91a5e92fe50565b4cf1db5676a6588d2ac664",
+      "journal_hex": "110000003d000000eb7402080a882a12dc8b173025d91a5e92fe50565b4cf1db5676a6588d2ac664",
+      "receipt_file": "T17_r61.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "679bb705b7a32861b2ccfc86936c39d42a700e7afc10d05b7ca37e1532151abe"
+    },
+    {
+      "name": "T18_r65",
+      "dimension": 18,
+      "rank": 65,
+      "symmetric": true,
+      "input_sha256": "900f1dea26afc557bb77815a16333930fa745852290d165ccf98bb34425d77ba",
+      "journal_hex": "1200000041000000900f1dea26afc557bb77815a16333930fa745852290d165ccf98bb34425d77ba",
+      "receipt_file": "T18_r65.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "79e07e3b69ce1349b7a7866cea710b358a8f1a7caf92dc04085bc6e7f93e11f6"
+    },
+    {
+      "name": "T19_r69",
+      "dimension": 19,
+      "rank": 69,
+      "symmetric": true,
+      "input_sha256": "ae715c290a9ec31298019a85d258338e626ed946ab4e9daad9c90c559455e13b",
+      "journal_hex": "1300000045000000ae715c290a9ec31298019a85d258338e626ed946ab4e9daad9c90c559455e13b",
+      "receipt_file": "T19_r69.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "61742eb8406b65574ffb9984517a3acc4b334c3f0fb5ad838c96d976da13f7ce"
+    },
+    {
+      "name": "T20_r74",
+      "dimension": 20,
+      "rank": 74,
+      "symmetric": true,
+      "input_sha256": "57ca066352e76a1c4360d13afc362daa03121e3cb1ff0b819bcac2af747cf5e9",
+      "journal_hex": "140000004a00000057ca066352e76a1c4360d13afc362daa03121e3cb1ff0b819bcac2af747cf5e9",
+      "receipt_file": "T20_r74.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "beafc5b715610354a49f4f824fec4e122ebcc4cdf926caf0efba0294a28eeaa8"
+    },
+    {
+      "name": "T21_r79",
+      "dimension": 21,
+      "rank": 79,
+      "symmetric": true,
+      "input_sha256": "afdad69c0f43b639329e661cb4b7fe3009a50b6384fb1adefed11c57f865194a",
+      "journal_hex": "150000004f000000afdad69c0f43b639329e661cb4b7fe3009a50b6384fb1adefed11c57f865194a",
+      "receipt_file": "T21_r79.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "ffe28e7ee068513965f839f710ca19c6da9f1679e085de5c231b7288b127eb29"
+    },
+    {
+      "name": "T22_r83",
+      "dimension": 22,
+      "rank": 83,
+      "symmetric": true,
+      "input_sha256": "e7b43e941b1409a4196ea6e24d8713272df8621851849263a5107c1bbc876192",
+      "journal_hex": "1600000053000000e7b43e941b1409a4196ea6e24d8713272df8621851849263a5107c1bbc876192",
+      "receipt_file": "T22_r83.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "6fc142da547e2a9df1d11c2b2f929fdd6b481e5d2ee5ac655d8f89e30e0c12c8"
+    },
+    {
+      "name": "T23_r89",
+      "dimension": 23,
+      "rank": 89,
+      "symmetric": true,
+      "input_sha256": "acb8d2594e54785d1a67c43b6817ab745ae8dcd0fc9f3b2ef7a92c7e1bdf1cb8",
+      "journal_hex": "1700000059000000acb8d2594e54785d1a67c43b6817ab745ae8dcd0fc9f3b2ef7a92c7e1bdf1cb8",
+      "receipt_file": "T23_r89.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "8559270c3c70b08d3657a118c881f449cd96097462c0c2aef622d8d7db02a4db"
+    },
+    {
+      "name": "T24_r94",
+      "dimension": 24,
+      "rank": 94,
+      "symmetric": true,
+      "input_sha256": "46576c8f606f75ff1582005bb0bbc902e889a04d6d923a3addbbb995146aef92",
+      "journal_hex": "180000005e00000046576c8f606f75ff1582005bb0bbc902e889a04d6d923a3addbbb995146aef92",
+      "receipt_file": "T24_r94.receipt.bin",
+      "receipt_bytes": 223306,
+      "receipt_sha256": "c69220011a5c0e647c295d3c073c186a2cf40ae47f09c4fb88441ba7ec25fc57"
+    }
+  ]
+}

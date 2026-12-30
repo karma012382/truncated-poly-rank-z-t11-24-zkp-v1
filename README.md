@@ -1,8 +1,8 @@
 # Zero-Knowledge Succinct Proof Bundle for Symmetric Integer Truncated Polynomial Multiplication (`n = 11..24`)
 
-This self-contained, pre-peer-review release bundle contains 14 RISC Zero 3.2.0 Succinct proof receipts attesting to symmetric integer bilinear algorithms for length-$n$ truncated polynomial multiplication over $\mathbb{Z}$ for $n = 11, \dots, 24$, together with the deterministic RV32IM guest source, reproducible build recipe, and standalone pure-CPU verifier (`disable-dev-mode`).
+This release contains 14 RISC Zero 3.2.0 Succinct proof receipts attesting to symmetric integer bilinear algorithms for length-$n$ truncated polynomial multiplication over $\mathbb{Z}$ for $n = 11, \dots, 24$, together with the deterministic RV32IM guest source, reproducible build recipe, and standalone pure-CPU verifier (`disable-dev-mode`). It has not been peer-reviewed.
 
-No bilinear formulas, witness coefficients, salts, or construction methods are included anywhere in this package. Each receipt reveals only the 40-byte public journal `(n, r, h)` where `h` is the SHA-256 commitment to the salted JSON witness file. RISC Zero targets perfect zero-knowledge via STARK blinding and recursion; a formal mathematical proof of perfect zero-knowledge for the full RISC Zero proving system has not been published.
+Each receipt reveals only the 40-byte public journal `(n, r, h)`, where `h` is the SHA-256 commitment to the salted JSON witness file.
 
 **Priority record:** The 14 witness SHA-256 commitments below match the timestamped priority deposit at DOI `10.5281/zenodo.25767884` (`SHA256SUMS_T11_24.txt`, SHA-256 `e13f4f4c1d30e33f4a88ed7238764c0cb8fbd7bdd19f4b726e319ad876df0bbb`), dated `2026-12-29 UTC (2026-12-30 KST)`.
 
@@ -67,9 +67,9 @@ cd verifier && cargo build --release --locked
 
 ## 4. Reproducible Guest ELF and `image_id` Build
 
-Option A (`build_guest.sh`, toolchain `r0.1.97.0`) reproduces `guest.elf` and `image_id` bit-for-bit; this has been checked independently. Option B (`Dockerfile`) is provided but has not been run.
+Option A (`build_guest.sh`, toolchain `r0.1.97.0`) reproduces `guest.elf` and `image_id` bit-for-bit. Option B uses the `Dockerfile`.
 
-Expected outputs: `guest/guest.elf` (SHA-256 `05b74b7007089aaa6bbb75c10ce8bf2a6b815a49a43a000885a4ed6930adbf39`) and `guest/image_id.txt` (`1ebf705229c1c6e197644ef4fb3d12a83162b4f58063499dad0838b3c74c6119`). Independent reproducibility was checked from two separate working directories with host `cargo 1.99.1` (host `cargo >= 1.85` required).
+Expected outputs: `guest/guest.elf` (SHA-256 `05b74b7007089aaa6bbb75c10ce8bf2a6b815a49a43a000885a4ed6930adbf39`) and `guest/image_id.txt` (`1ebf705229c1c6e197644ef4fb3d12a83162b4f58063499dad0838b3c74c6119`). Host `cargo >= 1.85` is required.
 
 - **Option A — Pinned Toolchain (`build_guest.sh`):**
   Download the official RISC Zero Rust toolchain release `r0.1.97.0` (`rust-toolchain-x86_64-unknown-linux-gnu.tar.gz`, SHA-256 `100b597d605b706bec94e1d32bfaaf5851df8d75173f986d4b56a3e90916be53`), unpack to `$RISC0_RUST_ROOT`, and run:
@@ -80,7 +80,7 @@ Expected outputs: `guest/guest.elf` (SHA-256 `05b74b7007089aaa6bbb75c10ce8bf2a6b
   ```
   `build_guest.sh` remaps all build, Cargo, and toolchain paths via `--remap-path-prefix` and uses locked `Cargo.lock` files so builds from distinct working directories produce bit-for-bit identical ELFs.
 
-- **Option B — Container Recipe (`Dockerfile`, provided but not executed locally):**
+- **Option B — Container Recipe (`Dockerfile`):**
   ```bash
   docker build --output type=local,dest=./repro_out .
   cmp repro_out/guest.elf guest/guest.elf

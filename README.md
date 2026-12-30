@@ -92,3 +92,5 @@ Expected outputs: `guest/guest.elf` (SHA-256 `05b74b7007089aaa6bbb75c10ce8bf2a6b
 Released under the MIT License (`LICENSE`).
 
 Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, software implementation, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
